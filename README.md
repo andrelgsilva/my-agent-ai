@@ -1,5 +1,14 @@
 # 🤖 Agent AI — Agente Inteligente com LangChain + Groq
 
+## 👥 Equipe
+
+| Nome | Contato |
+|---|---|
+| Andre Luis | andrelmss.gomes021@gmail.com |
+| Vinicius Miranda | viniciusmiranda99@gmail.com |
+
+---
+
 > Um agente conversacional que decide automaticamente entre responder com um LLM ou usar uma calculadora, dependendo do tipo de pergunta recebida.
 
 ---
